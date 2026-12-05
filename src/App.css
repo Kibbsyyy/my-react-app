@@ -1,0 +1,54 @@
+/** @format */
+
+.card {
+  max-width: 400px;
+  margin: 10px auto;
+  border: 3px solid black;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+}
+
+img {
+  width: 50%;
+  object-fit: cover;
+  margin: 10px auto;
+}
+
+h1 {
+  font-size: 2rem;
+  font-weight: bolder;
+}
+
+.intro {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  align-items: center;
+  width: 90%;
+  margin: 10px auto;
+
+  p {
+    margin-top: 5px;
+  }
+}
+
+.skill-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  width: 90%;
+  margin: 12px auto 20px;
+
+  p {
+    padding: 3px 12px 2px 8px;
+    border-radius: 3px;
+    font-weight: bold;
+    font-size: 0.87rem;
+
+    [data-key="Bash Scripting"] i {
+      background-color: orangered;
+    }
+  }
+}
